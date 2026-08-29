@@ -82,6 +82,9 @@ git clone https://github.com/upashanadutta-maker/distilbert-squad2-question-answ
 cd distilbert-squad2-question-answering
 pip install -r requirements.txt`
 ```
+### Model Checkpoint
+
+The trained DistilBERT checkpoint is not stored in this repository due to model size. The notebook reproduces the full fine-tuning and evaluation workflow and saves the trained checkpoint locally after each epoch.
 ## Tech Stack
 
 Python · PyTorch · Hugging Face Transformers · Datasets · Evaluate
