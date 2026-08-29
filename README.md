@@ -60,6 +60,19 @@ Tuning is necessary rather than cosmetic: the model trains on data that is 33% u
 
 Exact Match and F1 are identical on the unanswerable half, because the only correct output is an empty string and no partial overlap is possible. On the answerable half the 5-point gap between them reflects predictions that capture most of the correct span but include or omit a word.
 
+## Evaluation Notes
+
+The final reported score is a validation-tuned result, not an untouched test-set score.
+
+SQuAD v2.0 contains both answerable and unanswerable questions. The validation split is approximately 50% unanswerable, so an "always predict no answer" baseline would score roughly 50 EM / 50 F1.
+
+The no-answer threshold was tuned on the validation set to balance answerable and unanswerable performance. The selected threshold produced:
+
+- F1: 69.56
+- Exact Match: 66.59
+
+Because threshold selection and final reporting use the same validation set, these metrics should be interpreted as validation performance rather than an unbiased held-out test estimate.
+
 ## Tech Stack
 
 Python · PyTorch · Hugging Face Transformers · Datasets · Evaluate
