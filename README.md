@@ -73,6 +73,15 @@ The no-answer threshold was tuned on the validation set to balance answerable an
 
 Because threshold selection and final reporting use the same validation set, these metrics should be interpreted as validation performance rather than an unbiased held-out test estimate.
 
+## Setup and Run
+
+Clone the repository and install the dependencies:
+
+```bash
+git clone https://github.com/upashanadutta-maker/distilbert-squad2-question-answering.git
+cd distilbert-squad2-question-answering
+pip install -r requirements.txt`
+```
 ## Tech Stack
 
 Python · PyTorch · Hugging Face Transformers · Datasets · Evaluate
